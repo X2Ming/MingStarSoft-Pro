@@ -271,13 +271,14 @@ namespace StarSoftDesktop
                 }
             }
 
-            string[] roots = {
-                @"C:\Program Files\Adobe",
-                @"D:\Adobe",
-                @"D:\Program Files\Adobe",
-                @"G:\adobe",
-                @"G:\Adobe"
-            };
+            var roots = new List<string>();
+            roots.Add(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Adobe"));
+            foreach (var drive in DriveInfo.GetDrives())
+            {
+                if (drive.DriveType != DriveType.Fixed) continue;
+                roots.Add(System.IO.Path.Combine(drive.Name, "Adobe"));
+                roots.Add(System.IO.Path.Combine(drive.Name, "Program Files", "Adobe"));
+            }
             var found = new List<string>();
             foreach (var r in roots)
             {
@@ -986,7 +987,7 @@ namespace StarSoftDesktop
 
         public MainWindow()
         {
-            Title = "MingStarSoft Desktop · Lab 0.9.1 beta · U Point 4 · Photo R1.1";
+            Title = "MingStarSoft Pro · 0.9.1 Beta 2";
             Width = 1400;
             Height = 870;
             MinWidth = 1080;
@@ -1268,7 +1269,7 @@ namespace StarSoftDesktop
             about.Click += (s, e) => ShowAbout();
             AttachTip(about, "关于 MingStarSoft", "bottom");
             topLeft.Children.Add(about);
-            topLeft.Children.Add(new TextBlock { Text = "0.9.1 U4 Photo R1.1", FontSize = 10, FontFamily = MonoFont, Foreground = BrDim, Margin = new Thickness(5, 2, 10, 0), VerticalAlignment = VerticalAlignment.Center });
+            topLeft.Children.Add(new TextBlock { Text = "0.9.1 Beta 2", FontSize = 10, FontFamily = MonoFont, Foreground = BrDim, Margin = new Thickness(5, 2, 10, 0), VerticalAlignment = VerticalAlignment.Center });
             topLeft.Children.Add(new Border { Width = 1, Height = 18, Background = BrLine, Margin = new Thickness(0, 0, 8, 0) });
 
             _btnFileMenu = MakeMenuTriggerButton("文件  ▾");

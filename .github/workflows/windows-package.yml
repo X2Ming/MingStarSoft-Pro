@@ -1,0 +1,35 @@
+name: Windows portable package
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/msf-beta2]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.16.0'
+      - name: Build and verify portable application
+        shell: powershell
+        run: |
+          ./desktop/build-desktop.ps1 -BundleNode
+          New-Item -ItemType Directory -Path package | Out-Null
+          Copy-Item desktop/release/*.txt, desktop/release/*.cmd, LICENSE package
+          Move-Item desktop/dist package/MingStarSoftDesktop
+          $app = "package/MingStarSoftDesktop"
+          [Reflection.AssemblyName]::GetAssemblyName((Resolve-Path "$app/MingStarSoftDesktop.exe").Path)
+          & "$app/node.exe" -e "require('./package/MingStarSoftDesktop/worker.cjs')"
+          if ($LASTEXITCODE -ne 0) { throw "Worker loading failed" }
+          if (Test-Path "$app/*.md") { throw "Unexpected developer notes" }
+          Compress-Archive -Path package/* -DestinationPath MingStarSoft-Pro-Windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-x64
+          path: MingStarSoft-Pro-Windows-x64.zip

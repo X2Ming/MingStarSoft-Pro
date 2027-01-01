@@ -37,7 +37,7 @@ if ($SideBySide) {
 }
 New-Item -ItemType Directory -Force -Path $InstallDir | Out-Null
 
-foreach ($f in (@("MingStarSoftDesktop.exe","PLAN.md","NODE-LICENSE.txt","VALIDATION.md") + $RuntimeFiles)) {
+foreach ($f in (@("MingStarSoftDesktop.exe","NODE-LICENSE.txt") + $RuntimeFiles)) {
     $src = Join-Path $SrcDir $f
     if (Test-Path $src) {
         Copy-Item -LiteralPath $src -Destination (Join-Path $InstallDir $f) -Force
@@ -83,14 +83,15 @@ if ([string]::IsNullOrWhiteSpace($PhotoshopRoot)) {
     }
 }
 if ([string]::IsNullOrWhiteSpace($PhotoshopRoot)) {
-    $candidates = @("G:\adobe\Adobe Photoshop 2026", "C:\Program Files\Adobe\Adobe Photoshop 2026", "C:\Program Files\Adobe\Adobe Photoshop 2025", "C:\Program Files\Adobe\Adobe Photoshop 2024")
+    $candidates = Get-ChildItem -LiteralPath (Join-Path $env:ProgramFiles "Adobe") -Directory -Filter "Adobe Photoshop*" -ErrorAction SilentlyContinue |
+        Sort-Object Name -Descending | Select-Object -ExpandProperty FullName
     foreach ($c in $candidates) {
         if (Test-Path (Join-Path $c "Photoshop.exe")) { $PhotoshopRoot = $c; break }
     }
 }
 if ([string]::IsNullOrWhiteSpace($PhotoshopRoot)) {
     Write-Host "[MingStarSoft Desktop] App installed to $InstallDir, but Photoshop path was not auto-detected. Pass -PhotoshopRoot to install the Filter menu entry." -ForegroundColor Yellow
-    return
+    exit 2
 }
 
 $psExe = Join-Path $PhotoshopRoot "Photoshop.exe"

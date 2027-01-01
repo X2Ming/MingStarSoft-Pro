@@ -42,7 +42,6 @@ Copy-Item -LiteralPath (Join-Path $DesktopDir "worker.cjs")   -Destination (Join
 Copy-Item -LiteralPath (Join-Path $DesktopDir "photoshop.js") -Destination (Join-Path $DistDir "photoshop.js") -Force
 Copy-Item -LiteralPath (Join-Path $RepoRoot "plugin\engine.js") -Destination (Join-Path $DistDir "engine.js")  -Force
 Copy-Item -LiteralPath (Join-Path $RepoRoot "LICENSE")        -Destination (Join-Path $DistDir "LICENSE")      -Force
-Copy-Item -LiteralPath (Join-Path $DesktopDir "PLAN.md")      -Destination (Join-Path $DistDir "PLAN.md")      -Force
 
 if ($BundleNode) {
     $nodeSrc = (Get-Command node.exe -ErrorAction Stop).Source
@@ -53,11 +52,11 @@ if ($BundleNode) {
     Copy-Item -LiteralPath $nodeSrc -Destination (Join-Path $DistDir "node.exe") -Force
 }
 
-foreach ($legacy in @("StarSoftDesktop.exe","Launch-StarSoftDesktop.cmd")) {
+foreach ($legacy in @("PLAN.md","VALIDATION.md","StarSoftDesktop.exe","Launch-StarSoftDesktop.cmd")) {
     $lp = Join-Path $DistDir $legacy
     if (Test-Path -LiteralPath $lp) { Remove-Item -LiteralPath $lp -Force -ErrorAction SilentlyContinue }
 }
-foreach ($name in @("install-menu.ps1","VALIDATION.md","Launch-MingStarSoftDesktop.cmd")) {
+foreach ($name in @("install-menu.ps1","Launch-MingStarSoftDesktop.cmd")) {
     Copy-Item -LiteralPath (Join-Path $DesktopDir $name) -Destination $DistDir -Force
 }
 
