@@ -9,7 +9,7 @@
 - **Pro 与物理线性光软膝模型（`opticalKnee` / `midResponse`）**：桌面版「③ 光学柔焦」统一为柔焦镜 1–4 号，「细星轻柔」可单独叠加，并引入 `opticalKnee` 线性光软膝模型与 `midResponse` 控制（旧工程打开时完整保留原模型）。
 - **macOS 原生 Desktop & Lab 客户端**：新增原生 macOS 0.9.1 beta 客户端（`desktop/macos/`），支持 Native FP64 加速与自动化测试。
 - **MingStarSoft / Lab 离线 AI 预处理与一键安装**：在独立桌面端整合本地离线单图 AI 预处理（反卷积、降噪、去星与分层，自动 DirectML GPU 加速与 CPU 回退、512px 局部试参、精确重组底图与一键「进入精调 →」），新增软件内一键自动下载安装与离线 ZIP 导入。
-- **60fps 银河 U Point 与方案 A 黑白蒙版预览**：升级步骤 ① 银河蒙版 60fps 实时刷新 + Nik 风格银河 U Point（控制点/控制线提白与压黑、`Lm / Chr / Df`、独立取样点），以及步骤 ②③ 方案 A 黑白蒙版预览（`当前点 / 全部合成`、原像素核查与局部实时预览）。详见 [桌面端验证记录](desktop/VALIDATION.md)、[架构说明](desktop/ARCHITECTURE-0.9.md) 与 [开发交接](HANDOFF.md)。
+- **60fps 银河 U Point 与方案 A 黑白蒙版预览**：升级步骤 ① 银河蒙版 60fps 实时刷新 + Nik 风格银河 U Point（控制点/控制线提白与压黑、`Lm / Chr / Df`、独立取样点），以及步骤 ②③ 方案 A 黑白蒙版预览（`当前点 / 全部合成`、原像素核查与局部实时预览）。详见 [桌面端验证记录](desktop/VALIDATION.md) 与 [架构说明](desktop/ARCHITECTURE-0.9.md)。
 
 ## 0.9.0 beta（Desktop）
 

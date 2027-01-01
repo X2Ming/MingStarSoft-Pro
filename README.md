@@ -1,8 +1,8 @@
 # MingStarSoft Pro (MSF)
 
-[![Desktop](https://img.shields.io/badge/Desktop-0.9.1%20beta-1473e6)](https://github.com/X2Ming/StarSoft/releases/tag/v0.9.1-beta-windows-x64)
+[![Desktop](https://img.shields.io/badge/Desktop-0.9.1%20beta-1473e6)](https://github.com/X2Ming/MingStarSoft-Pro/releases/tag/v0.9.1-beta-windows-x64)
 
-[**下载 Windows x64 便携版（ZIP，约 35 MB）**](https://github.com/X2Ming/StarSoft/releases/download/v0.9.1-beta-windows-x64/MingStarSoft-Pro-0.9.1-beta-Windows-x64.zip) · [发行说明与 SHA-256](https://github.com/X2Ming/StarSoft/releases/tag/v0.9.1-beta-windows-x64)
+[**下载 Windows x64 便携版（ZIP，约 35 MB）**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta-windows-x64/MingStarSoft-Pro-0.9.1-beta-Windows-x64.zip) · [发行说明与 SHA-256](https://github.com/X2Ming/MingStarSoft-Pro/releases/tag/v0.9.1-beta-windows-x64)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS-lightgrey.svg)](#快速下载与安装)
 [![Photoshop](https://img.shields.io/badge/Photoshop-25.0%2B%20(2024--2026)-31A8FF.svg)](#photoshop-插件-089)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
@@ -20,7 +20,7 @@
 
 | 形态 | 适用平台 | 获取方式 | 适合人群 |
 | :--- | :--- | :--- | :--- |
-| **MingStarSoft Pro 桌面端（推荐）** | Windows 10/11 x64 | [**下载 Windows x64 便携版**](https://github.com/X2Ming/StarSoft/releases/download/v0.9.1-beta-windows-x64/MingStarSoft-Pro-0.9.1-beta-Windows-x64.zip) · [安装说明](#windows) | 想获得 16 位实时分屏、GPU 加速、内置离线 AI 去星（Lab）、U Point 局部控制与新版物理柔焦 |
+| **MingStarSoft Pro 桌面端（推荐）** | Windows 10/11 x64 | [**下载 Windows x64 便携版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta-windows-x64/MingStarSoft-Pro-0.9.1-beta-Windows-x64.zip) · [安装说明](#windows) | 想获得 16 位实时分屏、GPU 加速、内置离线 AI 去星（Lab）、U Point 局部控制与新版物理柔焦 |
 | **MingStarSoft Pro 桌面端（macOS）** | macOS 13+（Apple Silicon / Intel） | [**前往 Releases 下载 / 本地构建**](#macos) | macOS 原生 Swift 客户端，支持多核 FP64 加速与 Photoshop 双向联动 |
 | **Photoshop UXP 插件（0.8.9）** | Windows / macOS（PS 25.0+） | [**查看插件下载与安装**](#uxp) | 习惯全程留在 Photoshop 内完成三步向导、无外部依赖 |
 
@@ -103,7 +103,7 @@
 
 ### Windows
 
-1. [下载 Windows x64 便携版](https://github.com/X2Ming/StarSoft/releases/download/v0.9.1-beta-windows-x64/MingStarSoft-Pro-0.9.1-beta-Windows-x64.zip)，完整解压后双击 `启动MingStarSoftDesktop.cmd`（处理本地 TIFF 无需启动 Photoshop）。
+1. [下载 Windows x64 便携版](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta-windows-x64/MingStarSoft-Pro-0.9.1-beta-Windows-x64.zip)，完整解压后双击 `启动MingStarSoftDesktop.cmd`（处理本地 TIFF 无需启动 Photoshop）。
 2. 如需在 Photoshop 中通过 **滤镜 → MingStarSoft → MingStarSoft Desktop…** 一键唤起，关闭桌面端后运行 `一键安装到Photoshop菜单.cmd`，再重启 Photoshop。
 
 [![MingStarSoft Windows 3D 液滴启动动画预览](docs/windows-startup-liquid.gif)](docs/windows-startup-liquid.mp4)
