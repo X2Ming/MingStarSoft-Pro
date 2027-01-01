@@ -28,13 +28,13 @@
 | [![蓝星原始原图](arch-pro/raw-2.png)](arch-pro/raw-2.png) | [![蓝星第 ② 步无柔焦](arch-pro/before-2.png)](arch-pro/before-2.png) | [![蓝星旧版 UXP](arch-pro/uxp-2.png)](arch-pro/uxp-2.png) | [![蓝星新版桌面端最终成片](arch-pro/desktop-2.png)](arch-pro/desktop-2.png) |
 | [![暖星原始原图](arch-pro/raw-3.png)](arch-pro/raw-3.png) | [![暖星第 ② 步无柔焦](arch-pro/before-3.png)](arch-pro/before-3.png) | [![暖星旧版 UXP](arch-pro/uxp-3.png)](arch-pro/uxp-3.png) | [![暖星新版桌面端最终成片](arch-pro/desktop-3.png)](arch-pro/desktop-3.png) |
 
-### 2. 45MP 横/竖构图对比（旧版引擎 vs 新版物理光学引擎）
+### 2. 银河星野处理前后对比
 
-同一份 45MP 16 位底图、相同主参数下，对比旧版 UXP 0.8.9 引擎（左）与新版物理光学引擎（右，前 700 颗星 · 中暗星响应 `20%` · 单层直出）：
+[![银河星野处理前后对比，含蓝白主星、暖色亮星与蓝色伴星的同位置放大图](arch-pro/milky-way-blink.png)](arch-pro/milky-way-blink.png)
 
-[![DSC4289 动态切换对比：旧版 UXP 0.8.9 vs MingStarSoft Pro](arch-pro/4289-uxp-vs-pro.gif)](arch-pro/4289.png)
+每 2 秒切换一次。看下方三处放大图，对比主星的光晕过渡、暖星的颜色和周围小星的清晰度。[查看 GIF 版](arch-pro/milky-way-blink.gif)
 
-> 上图为 **旧版 UXP 0.8.9 ↔ MingStarSoft Pro** 同位置动态切换预览（点击动图可查看 [1860 × 1537 静态并排大图](arch-pro/4289.png)）。
+[另看旧版 UXP 0.8.9 与桌面版的静态对比](arch-pro/4289.png)
 
 <details>
 <summary>展开更多实拍案例：DSC4283 竖构图银核对比、四天区局部矩阵与手绘蒙版跟随</summary>

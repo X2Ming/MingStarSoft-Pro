@@ -43,9 +43,9 @@
 
 ## 实拍效果对比
 
-[![DSC4289 动态切换对比：旧版 UXP 0.8.9 vs MingStarSoft Pro](docs/arch-pro/4289-uxp-vs-pro.gif)](docs/arch-pro/4289.png)
+[![银河星野处理前后对比，含蓝白主星、暖色亮星与蓝色伴星的同位置放大图](docs/arch-pro/milky-way-blink.png)](docs/arch-pro/milky-way-blink.png)
 
-同一片星空在 Photoshop 插件 0.8.9 和 MingStarSoft Pro 桌面版之间切换。观察亮星边缘和附近的小星，也可以[打开静态并排大图](docs/arch-pro/4289.png)。
+每 2 秒切换一次。看下方三处放大图，对比主星的光晕过渡、暖星的颜色和周围小星的清晰度。[查看 GIF 版](docs/arch-pro/milky-way-blink.gif)
 
 ### 1. 银拱全景 · 从原图到成片
 
