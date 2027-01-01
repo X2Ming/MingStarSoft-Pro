@@ -4,13 +4,15 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS-lightgrey.svg)](#快速下载与安装)
 [![Photoshop](https://img.shields.io/badge/Photoshop-25.0%2B%20(2024--2026)-31A8FF.svg)](#uxp)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![小红书](https://img.shields.io/badge/小红书-FF2442)](https://xhslink.com/o/77nmr7dIhcw)
+[![抖音](https://img.shields.io/badge/抖音-161823)](https://v.douyin.com/9grIN93uoVk/)
 
 **为银河、星座与深空照片打造的 16 位无损星点塑型与光学柔焦工具。**
 分区缩星 → 亮星强化 → 物理光学柔焦，三步完成自然通透的星点质感。支持从单张原图直接离线 AI 去星起步，也支持与 Adobe Photoshop 双向无损分层联动。
 
 [**下载 Windows x64 便携版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-Windows-x64.zip)　·　[**下载 macOS Apple 芯片版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-macOS-arm64.zip)　·　[更新说明](https://github.com/X2Ming/MingStarSoft-Pro/releases/tag/v0.9.1-beta.2)
 
-[立即下载](#快速下载与安装) · [效果对比](#screens) · [三步上手](#adjust) · [柔焦层次指南](#layering) · [Photoshop 插件](#uxp) · [常见问题](#faq) · [问题反馈](#feedback) · [开发文档](#dev)
+[安装说明](#install) · [效果对比](#screens) · [三步上手](#adjust) · [柔焦层次指南](#layering) · [Photoshop 插件](#uxp) · [常见问题](#faq) · [问题反馈](#feedback) · [更多资料](#dev)
 
 [![MingStarSoft Pro — 16 位无损星点塑型与光学柔焦](docs/mingstarsoft-pro-poster.jpg)](docs/mingstarsoft-pro-poster.jpg)
 
@@ -61,7 +63,7 @@
 | :--- | :--- |
 | [![第 ② 步缩星与亮星强化基准](docs/arch-pro/before.png)](docs/arch-pro/before.png) | [![UXP 0.8.9 单层柔焦成片](docs/arch-pro/uxp.png)](docs/arch-pro/uxp.png) |
 
-**同位置局部对比**（420 × 260 未缩放）：重点观察蓝色主星周围的伴星层次、暖星外晕的平滑衰减与色彩保持。
+**同位置局部对比**　点开原图，观察蓝色主星周围的小星，以及暖星光晕的颜色和过渡。
 
 | 原图 | 第 ② 步无柔焦 | 旧版 UXP 0.8.9 | MingStarSoft Pro 单层成片 |
 | :--- | :--- | :--- | :--- |
@@ -194,9 +196,9 @@ Photoshop 25.0 及以上版本可用。先用[桌面端 Lab](#lab)、StarXTermin
 
 | 安装包 | 适用方式 |
 | :--- | :--- |
-| [Windows 一键安装包（ZIP）](StarSoft-0.8.9-Windows.zip) | 完整解压后双击 `一键安装到Photoshop.bat`，重启 Photoshop（[详细教程](installer/安装教程.md)） |
-| [macOS 插件包（ZIP）](StarSoft-0.8.9-macOS.zip) | 将 `com.xming.starsoft.local` 复制到 Photoshop 的 `Plug-ins` 目录，`Cmd + Q` 完全退出后重启（[详细教程](installer/安装与使用说明-macOS.md)） |
-| [Creative Cloud 安装包（CCX）](StarSoft-0.8.9.ccx) | 双击通过 Adobe Creative Cloud 安装（Win / macOS 通用） |
+| [Windows 一键安装包（ZIP）](https://raw.githubusercontent.com/X2Ming/MingStarSoft-Pro/main/StarSoft-0.8.9-Windows.zip) | 完整解压后双击 `一键安装到Photoshop.bat`，重启 Photoshop（[详细教程](installer/安装教程.md)） |
+| [macOS 插件包（ZIP）](https://raw.githubusercontent.com/X2Ming/MingStarSoft-Pro/main/StarSoft-0.8.9-macOS.zip) | 将 `com.xming.starsoft.local` 复制到 Photoshop 的 `Plug-ins` 目录，`Cmd + Q` 完全退出后重启（[详细教程](installer/安装与使用说明-macOS.md)） |
+| [Creative Cloud 安装包（CCX）](https://raw.githubusercontent.com/X2Ming/MingStarSoft-Pro/main/StarSoft-0.8.9.ccx) | 双击通过 Adobe Creative Cloud 安装（Win / macOS 通用） |
 | [免安装单文件脚本（PSJS）](MingStarSoft.psjs) | 在 Photoshop 选择 **文件 → 脚本 → 浏览** 直接运行 |
 
 安装 0.8.9 后，在「增效工具 → StarSoft 星点柔焦」中打开。
@@ -223,7 +225,7 @@ Photoshop 25.0 及以上版本可用。先用[桌面端 Lab](#lab)、StarXTermin
 
 | 遇到的情况 | 排查建议 |
 | :--- | :--- |
-| 在 PS 里找不到入口 | 桌面端联动在 **「滤镜」** 菜单，UXP 插件在 **「增效工具」** 菜单；旧包请找 `StarSoft`，并确认安装到了当前运行的 PS 版本目录 |
+| 在 PS 里找不到入口 | Windows 安装菜单后，在「滤镜 → MingStarSoft」打开。Mac 可从桌面版「文件 → 从 Photoshop 读取当前文档」进入。UXP 插件在「增效工具 → StarSoft 星点柔焦」 |
 | Mac 首次打开提示无法验证开发者 | 在「系统设置 → 隐私与安全性」中查看打开选项。当前测试版尚未公证 |
 | 主星合适，但中小星点没变化 | 检查 **选星范围**、强化蒙版与局部排除；已入选的中暗星调高 **「中暗星响应」**，未覆盖的极细星追加 **「细星轻柔」** |
 | 勾选跟随强化蒙版后命中 0 颗 | 强化组当前为纯黑蒙版尚未涂白；先用白色柔边画笔在组蒙版点亮主星，或取消勾选跟随 |
@@ -234,6 +236,8 @@ Photoshop 25.0 及以上版本可用。先用[桌面端 Lab](#lab)、StarXTermin
 <a id="feedback"></a>
 
 ## 问题反馈与交流
+
+更多星空摄影作品，欢迎来我的[小红书](https://xhslink.com/o/77nmr7dIhcw)和[抖音](https://v.douyin.com/9grIN93uoVk/)看看。
 
 请在 [GitHub Issues](https://github.com/X2Ming/MingStarSoft-Pro/issues) 留下系统版本、操作步骤和截图。涉及 Photoshop 联动时，请一并写上 Photoshop 版本。
 
