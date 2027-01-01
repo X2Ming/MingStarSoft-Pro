@@ -43,7 +43,7 @@ ACCEL_SRC="$SCRIPT_DIR/accel/starsoft_accel.mm"
 ACCEL_OUT="$SCRIPT_DIR/accel/starsoft_accel.node"
 if [[ -n "$NODE_INC" ]]; then
   echo "[MingStarSoft macOS] Compiling starsoft_accel.node (headers: $NODE_INC)..."
-  clang++ -O3 -ffp-contract=off -std=c++17 -bundle -undefined dynamic_lookup \
+  clang++ -mmacosx-version-min=13.0 -O3 -ffp-contract=off -std=c++17 -bundle -undefined dynamic_lookup \
     -DNODE_GYP_MODULE_NAME=starsoft_accel \
     -I"$NODE_INC" \
     "$ACCEL_SRC" \
@@ -82,8 +82,6 @@ MODULES=(
   "worker.cjs"
   "photoshop.js"
   "lab_runner.py"
-  "PLAN.md"
-  "VALIDATION.md"
 )
 for f in "${MODULES[@]}"; do
   cp -f "$DESKTOP_DIR/$f" "$RUNTIME/$f"
@@ -121,6 +119,15 @@ if [[ "$BUNDLE_NODE" -eq 1 ]]; then
   echo "[MingStarSoft macOS] Bundling Node.js runtime from $NODE_SRC..."
   cp -f "$NODE_SRC" "$RUNTIME/node"
   chmod +x "$RUNTIME/node"
+  notice="$DESKTOP_DIR/notices/node-$(node --version)-LICENSE.txt"
+  if [[ ! -f "$notice" ]]; then
+    notice="$(dirname "$NODE_SRC")/../share/doc/node/LICENSE"
+  fi
+  if [[ ! -f "$notice" ]]; then
+    echo "Missing Node license for $(node --version). Add it to desktop/notices before bundling." >&2
+    exit 1
+  fi
+  cp "$notice" "$RUNTIME/NODE-LICENSE.txt"
 fi
 
 # 6. Build macOS AppIcon.icns from MingStarSoft_Icon_128.png (standard PNG-in-ICNS)
@@ -167,9 +174,9 @@ cat > "$CONTENTS/Info.plist" << 'EOF'
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>MingStarSoft Desktop</string>
+    <string>MingStarSoft Pro</string>
     <key>CFBundleDisplayName</key>
-    <string>MingStarSoft Desktop</string>
+    <string>MingStarSoft Pro</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -177,7 +184,7 @@ cat > "$CONTENTS/Info.plist" << 'EOF'
     <key>NSHumanReadableCopyright</key>
     <string>© 2026 X_ming · https://github.com/X2Ming</string>
     <key>CFBundleVersion</key>
-    <string>0.9.1-beta</string>
+    <string>901.2</string>
     <key>LSMinimumSystemVersion</key>
     <string>13.0</string>
     <key>NSHighResolutionCapable</key>
@@ -246,7 +253,8 @@ TMPDIR=/tmp CLANG_MODULE_CACHE_PATH="$SWIFT_CACHE" swiftc -O \
 
 # 9. Ad-hoc codesign for smooth local launch on Apple Silicon
 if command -v codesign >/dev/null 2>&1; then
-  codesign --force --deep --sign - "$APP_BUNDLE" >/dev/null 2>&1 || true
+  codesign --force --deep --sign - "$APP_BUNDLE"
+  codesign --verify --deep --strict "$APP_BUNDLE"
 fi
 
 echo "[MingStarSoft macOS] Build succeeded:"

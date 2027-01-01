@@ -2,6 +2,12 @@
 
 本文件记录 **MingStarSoft (MSF)**（原 StarSoft）桌面端与 Photoshop UXP 插件的完整版本更新历史。
 
+## 0.9.1 Beta 2 · MingStarSoft Pro
+
+- Mac 版统一主程序与加速模块的最低系统版本，安装 Lab 前检查 Python 环境，导入官方组件包时校验文件完整性。
+- Windows 版改进 Photoshop 目录检测，菜单安装失败时显示提示。
+- 两个平台统一窗口标题，精简发行包文档。
+
 ## 0.9.1 beta · Pro（Desktop · Lab）
 
 - **原生 3D 液滴启动动画与本地工程分层导出到 PS**：Windows 桌面端新增原生 3D 立体星旋转 + 液滴变形启动动画（支持点击/`Esc` 跳过、后台同步读 PS 图层与低资源静态回退）；Windows / macOS 双端新增本地 `.msf` 工程与双 TIFF 一键「分层导出到 PS」（新建独立 16 位分层文档）及普通照片「导出到 PS」。

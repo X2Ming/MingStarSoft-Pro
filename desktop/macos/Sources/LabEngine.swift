@@ -109,12 +109,16 @@ enum LabEngine {
         return findPython(for: dir) != nil
     }
 
-    static func findPython(for dir: URL) -> String? {
+    static func findPython(for dir: URL? = nil) -> String? {
         let fm = FileManager.default
-        let candidates = [
-            dir.appendingPathComponent("runtime/venv/bin/python3").path,
-            dir.appendingPathComponent("runtime/bin/python3").path,
-            dir.appendingPathComponent("runtime/python3").path,
+        let bundled = dir.map { base in
+            ["runtime/venv/bin/python3", "runtime/bin/python3", "runtime/python3"].map {
+                base.appendingPathComponent($0).path
+            }
+        } ?? []
+        let candidates = bundled + [
+            "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3",
+            "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
             "/opt/homebrew/bin/python3.12",
             "/opt/homebrew/bin/python3.13",
             "/opt/homebrew/bin/python3.11",
@@ -129,6 +133,28 @@ enum LabEngine {
             return py
         }
         return nil
+    }
+
+    static func checkInstallEnvironment() throws {
+        // Probe the interpreter that a fresh installation will use, excluding any old Lab venv.
+        let hint = "请先从 python.org 安装 macOS 版 Python 3.12，重新打开应用后再安装 Lab。已有双 TIFF 可直接精调。"
+        guard let py = findPython() else { throw StarSoftError(hint) }
+        if py == "/usr/bin/python3" {
+            let tools = Process()
+            tools.executableURL = URL(fileURLWithPath: "/usr/bin/xcode-select")
+            tools.arguments = ["-p"]
+            tools.standardOutput = FileHandle.nullDevice
+            tools.standardError = FileHandle.nullDevice
+            try tools.run()
+            tools.waitUntilExit()
+            guard tools.terminationStatus == 0 else { throw StarSoftError(hint) }
+        }
+        let probe = Process()
+        probe.executableURL = URL(fileURLWithPath: py)
+        probe.arguments = ["-I", "-B", "-c", "import venv"]
+        try probe.run()
+        probe.waitUntilExit()
+        guard probe.terminationStatus == 0 else { throw StarSoftError(hint) }
     }
 
     static func tryBackend() -> (backend: URL, python: String)? {
@@ -324,6 +350,7 @@ enum LabEngine {
         let root = targetRoot ?? managedBackendRoot
         try fm.createDirectory(at: root, withIntermediateDirectories: true)
         let uid = String(UUID().uuidString.replacingOccurrences(of: "-", with: "").prefix(8))
+        try checkInstallEnvironment()
         let tmpZip = root.appendingPathComponent("InDe-download-\(uid).zip.part")
         defer { try? fm.removeItem(at: tmpZip) }
 

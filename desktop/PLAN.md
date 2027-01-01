@@ -73,4 +73,4 @@
 - 单边上限 65535，像素总数不超过 3.2 亿。超过 8000 万像素必须分带。内存 8 GB 级别时 1600 万以上也分带。开启「优先节省内存」后下次读取强制分带，扫描最多两个线程。「文件 → 性能与临时目录」可改暂存盘。300 MP 建议为程序单独预留约 20 GB，再为最终文件与 PS 暂存留量。
 - 默认数据在 %LOCALAPPDATA%\MingStarSoftDesktop\0.9.1-Lab-U4，和旧版隔离（首次启动自动迁移旧 StarSoftDesktop 数据）。环境变量 STARSOFT_DATA_ROOT、STARSOFT_SCRATCH 和 STARSOFT_LOW_MEMORY=1 供自定义和验收使用。工程自带原始快照与编辑历史。PS 的本机关联不随工程授权迁移。
 - 使用 01 附带的 Windows x64 Node v24.16.0、.NET Framework 4.x csc 和本仓库的 Koffi。改动共享引擎时，先从 Source 执行 node scripts/build.cjs --standalone-only，再在 desktop 运行 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build-desktop.ps1 -BundleNode。正式压缩包只按 ../../tools/package.ps1 的清单生成。
-- 本轮不覆盖安装，不改 PS 菜单，不提交或推送 Git。各阶段结果、复验命令、输出路径和已知限制见 VALIDATION.md。
+- 历史验证结果见 [验证记录](VALIDATION.md)。

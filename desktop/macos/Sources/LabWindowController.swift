@@ -824,8 +824,9 @@ final class LabWindowController: NSWindowController, NSWindowDelegate {
         work("正在校验并安装本地 Lab 组件…") { [weak self] in
             guard let self = self else { return }
             _ = try await Task.detached {
-                try LabEngine.installBackendFromZip(
-                    zipURL: url, verifyOfficialSha256: false,
+                try LabEngine.checkInstallEnvironment()
+                return try LabEngine.installBackendFromZip(
+                    zipURL: url, verifyOfficialSha256: true,
                     isCancelled: { self.cancelFlag.value },
                     progress: { p, msg in
                         DispatchQueue.main.async {

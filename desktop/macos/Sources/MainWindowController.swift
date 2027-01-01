@@ -294,7 +294,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
             backing: .buffered,
             defer: false
         )
-        win.title = "MingStarSoft Desktop · Lab 0.9.1 beta · U Point 4 · Photo R1.1"
+        win.title = "MingStarSoft Pro · 0.9.1 Beta 2"
         win.minSize = NSSize(width: 1080, height: 680)
         win.backgroundColor = Theme.shell
         win.appearance = NSAppearance(named: .darkAqua)
@@ -445,7 +445,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
         let topLeft = makeHStack(spacing: 8, alignment: .centerY)
         topLeft.addArrangedSubview(makeBrandIconView(size: 28))
         topLeft.addArrangedSubview(makeLabel("MingStarSoft", size: 14, weight: .bold, color: Theme.porcelain))
-        topLeft.addArrangedSubview(makeLabel("0.9.1 U4 Photo R1.1", size: 10, color: Theme.dim, mono: true))
+        topLeft.addArrangedSubview(makeLabel("0.9.1 Beta 2", size: 10, color: Theme.dim, mono: true))
 
         let sep1 = NSView()
         sep1.wantsLayer = true; sep1.layer?.backgroundColor = Theme.line.cgColor

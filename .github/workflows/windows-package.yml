@@ -1,8 +1,6 @@
 name: Windows portable package
 on:
   workflow_dispatch:
-  push:
-    branches: [codex/msf-beta2]
 permissions:
   contents: read
 jobs:
