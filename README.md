@@ -3,7 +3,7 @@
 [![Desktop](https://img.shields.io/badge/Desktop-0.9.1%20Beta%202-1473e6)](https://github.com/X2Ming/MingStarSoft-Pro/releases/tag/v0.9.1-beta.2)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS-lightgrey.svg)](#快速下载与安装)
 [![Photoshop](https://img.shields.io/badge/Photoshop-25.0%2B%20(2024--2026)-31A8FF.svg)](#uxp)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MSF-NC-1.0](https://img.shields.io/badge/License-MSF--NC--1.0%20(Non--Commercial%20%2B%20NO%20CLAUDE)-red.svg)](LICENSE)
 [![小红书](https://img.shields.io/badge/小红书-FF2442)](https://xhslink.com/o/77nmr7dIhcw)
 [![抖音](https://img.shields.io/badge/抖音-161823)](https://v.douyin.com/9grIN93uoVk/)
 
@@ -251,4 +251,4 @@ Photoshop 25.0 及以上版本可用。先用[桌面端 Lab](#lab)、StarXTermin
 
 ## 许可证
 
-[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) · © 2026 [X2Ming](https://github.com/X2Ming)
+[MingStarSoft Non-Commercial + NO CLAUDE License（MSF-NC-1.0）](LICENSE) · © 2026–2027 [X2Ming](https://github.com/X2Ming)

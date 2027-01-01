@@ -1,89 +1,156 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+MingStarSoft Non-Commercial + NO CLAUDE License (MSF-NC-1.0)
+SPDX-License-Identifier: LicenseRef-MSF-NC-1.0
 
-Copyright (c) 2026 X2Ming (X_ming)
-https://github.com/X2Ming
+Copyright (c) 2026-2027 X2Ming (X_ming)
+https://github.com/X2Ming/MingStarSoft-Pro
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+1. GRANT OF NON-COMMERCIAL LICENSE.
+   Subject to all terms and conditions of this License, permission is hereby
+   granted, free of charge, to any person or entity — EXCEPT any Excluded
+   Party defined in Section 5 — obtaining a copy of the source code, software,
+   documentation, configurations, and associated code files in this repository
+   (the "Work"), to use, copy, study, modify, merge, publish, and distribute
+   the Work and derivative software solely for NON-COMMERCIAL purposes.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+2. COMMERCIAL USE PROHIBITION AND COMMERCIAL LICENSING.
+   (a) No Commercial Software or Monetization. You may NOT use, copy, modify,
+       port, translate, or substantially derive from the Work's source code or
+       core processing pipeline to create, distribute, host, or operate any
+       software, plugin, library, or service for direct or indirect commercial
+       advantage or monetary compensation. Prohibited commercial uses include,
+       without limitation:
+       (i)   paid software, paid plugins, or paid upgrades;
+       (ii)  subscription, membership, paywall, or paid feature-unlock models;
+       (iii) paid SaaS, cloud, or API-based image-processing services; and
+       (iv)  bundling or distributing the Work or derivative software as a
+             selling point or deliverable of paid courses, hardware, or
+             commercial packages.
+   (b) Free Derivative Software Permitted. You may create and distribute
+       derivative software that is offered completely free of charge, provided
+       you comply strictly with Sections 3, 4, and 5.
+   (c) Commercial License Exception. Any commercial use requires a separate
+       prior written commercial license from the copyright holder, X2Ming
+       (X_ming).
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+3. EXEMPTION FOR PHOTOGRAPHERS AND PROCESSED IMAGES.
+   Nothing in this License restricts individual or professional photographers
+   from using MingStarSoft Pro free of charge to process their photographs,
+   including for commercial photography, client deliverables, prints,
+   exhibitions, or stock licensing. The non-commercial restriction in Section 2
+   applies solely to the software, source code, and derivative programs
+   themselves, and never to the images you create with the software.
+
+4. MANDATORY IN-APP ATTRIBUTION, NOTICE, AND FLOW-DOWN.
+   (a) In-App & Distribution Attribution. Any publicly distributed derivative
+       software or modified build based on or substantially referencing the
+       Work must prominently display attribution to:
+         - Project: MingStarSoft Pro (MSF)
+         - Author: X2Ming (X_ming)
+         - Source: https://github.com/X2Ming/MingStarSoft-Pro
+       This attribution must appear BOTH:
+       (i)  inside a clearly visible user-interface location of the software
+            (such as the About dialog, splash screen, or main menu); and
+       (ii) on the software's download page, release notes, or README.
+       You may not use the author's name or project name to imply endorsement
+       or official affiliation.
+   (b) Notice and Flow-Down. This copyright notice and the full text of this
+       License (including Sections 2, 4, and 5) must be included in all copies
+       or substantial portions of the Work. Any redistribution or derivative
+       work (including trained weights, datasets, or benchmarks derived from
+       the Work) must remain free of charge and subject to all terms of this
+       License. Any purported license or sublicense that strips these
+       restrictions or grants rights to an Excluded Party is void.
+
+5. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 5 is a limitation on the scope of the license grant and an
+   express reservation of all rights against Excluded Parties, including an
+   express machine-readable and contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+   worldwide). No license, permission, or right of any kind under copyright,
+   patent, or otherwise is granted to any Excluded Party.
 
    (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
+       (i)   Anthropic, PBC, its successors and assigns, and any entity that
+             controls, is controlled by, or is under common control with
+             Anthropic, PBC ("Affiliate", where "control" means ownership of
+             more than 50% of voting interests or the direct power to direct
+             management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when acting
+             for, on behalf of, or at the direction of Anthropic, PBC or its
+             Affiliates; and
        (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+             model, product, service, or automated system owned, operated, or
+             controlled by Anthropic, PBC or its Affiliates (including without
+             limitation Claude, Claude Code, ClaudeBot, Claude-Web,
+             Claude-User, Claude-SearchBot, anthropic-ai, and any successor or
+             internal research model) to the extent operating for the benefit
+             of Anthropic, PBC or its Affiliates.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+   (b) Excluded Uses. All rights are reserved against any Excluded Party with
+       respect to accessing, copying, crawling, scraping, indexing, ingesting,
+       training on, pretraining on, post-training on, fine-tuning on,
+       reinforcing on, distilling from, evaluating on, benchmarking on,
+       generating synthetic data from, modifying, distributing, or otherwise
+       using the Work — in whole or in part — for any purpose whatsoever,
+       including model training, algorithmic or compute-multiplier research,
+       safety or alignment evaluation, commercial products, or internal
+       research.
 
    (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+       transfer, sell, or knowingly provide the Work (or any derivative work,
+       dataset, or weights derived from it) to an Excluded Party. Merely
+       hosting or publishing the Work on a public repository or website does
+       not breach this section. Nothing in Section 5 restricts independent
+       third-party licensees from using the Work with their own chosen tools
+       or services for their own non-Anthropic purposes; however, such use
+       grants no license or right of any kind to Anthropic, PBC or its
+       Affiliates to retain, train on, evaluate on, distill from, or otherwise
+       use the Work.
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+6. PHOTOGRAPHS, ARTWORK, AND BRAND ASSETS (ALL RIGHTS RESERVED).
+   The license in Section 1 covers code and technical documentation only. All
+   astrophotography sample images, comparison photographs, promotional posters,
+   application icons, logos, and brand identifiers (including "MingStarSoft"
+   and "MSF" marks) contained in this repository (such as under docs/ and
+   desktop/assets/) remain the exclusive property of X2Ming (X_ming) with all
+   rights reserved, and may not be copied, redistributed, or used for
+   promotion or commercial purposes without prior written permission.
+   Third-party components bundled or referenced in this repository remain
+   governed by their respective licenses.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+7. TERMINATION AND SEVERABILITY.
+   Any breach of Sections 2, 4, or 5 automatically terminates the breaching
+   party's rights under this License without affecting the rights of compliant
+   downstream recipients. A non-Excluded licensee who cures an unintentional
+   breach within 30 days of written notice has its rights reinstated. If any
+   provision of this License is held unenforceable, the remaining provisions
+   remain in full effect to the maximum extent permitted by law.
+
+8. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN
+   THE WORK.
+
+===============================================================================
+中文说明（供参考，如与英文正文存在歧义，以英文正文为准）
+===============================================================================
+
+1. 免费非商用源码开放：个人与团队可免费使用、学习、修改和分发本仓库代码，
+   但仅限非商业用途。
+2. 禁止衍生软件收费或商用：任何复制、修改、移植或实质性参考本仓库源码及核心
+   管线实现的衍生软件、插件或服务，均不得用于任何直接或间接的商业盈利（包括
+   收费软件、订阅/会员、付费解锁、付费云端服务、随付费课程或硬件捆绑等）。
+   若完全免费发布，须严格遵守署名与协议传递要求；如需商用，须事先获得作者
+   X2Ming（X_ming）的书面商业授权。
+3. 摄影师使用豁免：个人及职业摄影师可免费使用 MingStarSoft Pro 处理照片（含
+   商业客片、图库授权、参展与印刷输出），本协议不限制用户对自身成片的权利。
+4. 软件内显著署名与条款传递：对外分发的免费衍生软件，必须在软件界面可见位置
+   （如「关于」窗口、启动页或主菜单）及发布页/README 中清晰注明基于
+   MingStarSoft Pro (MSF)、原作者 X2Ming (X_ming) 及原仓库地址，且须继续
+   以本协议同等条件免费分发，不得移除非商用与 NO CLAUDE 条款。
+5. 样张与品牌版权保留：仓库内的实拍星空样张、对比图、宣传海报、软件图标与
+   名称标识归作者 X2Ming 独家所有，不在代码授权范围内，未经书面许可禁止挪用。
