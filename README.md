@@ -14,6 +14,10 @@
 
 [![MingStarSoft Pro — 16 位无损星点塑型与光学柔焦](docs/mingstarsoft-pro-poster.jpg)](docs/mingstarsoft-pro-poster.jpg)
 
+[![MingStarSoft Windows 3D 液滴启动动画预览](docs/windows-startup-liquid.gif)](docs/windows-startup-liquid.mp4)
+
+[查看 Windows 版 3D 液滴启动动画（高清 MP4）](docs/windows-startup-liquid.mp4)
+
 <a id="install"></a>
 
 ## 快速下载与安装
@@ -36,6 +40,10 @@
 <a id="screens"></a>
 
 ## 实拍效果对比
+
+[![DSC4289 动态切换对比：旧版 UXP 0.8.9 vs MingStarSoft Pro](docs/arch-pro/4289-uxp-vs-pro.gif)](docs/arch-pro/4289.png)
+
+同一片星空在 Photoshop 插件 0.8.9 和 MingStarSoft Pro 桌面版之间切换。观察亮星边缘和附近的小星，也可以[打开静态并排大图](docs/arch-pro/4289.png)。
 
 ### 1. 银拱全景 · 从原图到成片
 
@@ -60,13 +68,7 @@
 | [![蓝星原图](docs/arch-pro/raw-2.png)](docs/arch-pro/raw-2.png) | [![蓝星第 ② 步无柔焦](docs/arch-pro/before-2.png)](docs/arch-pro/before-2.png) | [![蓝星旧版 UXP](docs/arch-pro/uxp-2.png)](docs/arch-pro/uxp-2.png) | [![蓝星新版桌面端最终成片](docs/arch-pro/desktop-2.png)](docs/arch-pro/desktop-2.png) |
 | [![暖星原图](docs/arch-pro/raw-3.png)](docs/arch-pro/raw-3.png) | [![暖星第 ② 步无柔焦](docs/arch-pro/before-3.png)](docs/arch-pro/before-3.png) | [![暖星旧版 UXP](docs/arch-pro/uxp-3.png)](docs/arch-pro/uxp-3.png) | [![暖星新版桌面端最终成片](docs/arch-pro/desktop-3.png)](docs/arch-pro/desktop-3.png) |
 
-### 2. 横竖构图 · Photoshop 插件与桌面版对比
-
-同一张照片在两个版本间切换，观察亮星边缘和相邻小星的变化。点击动图可查看[静态并排大图](docs/arch-pro/4289.png)。
-
-[![DSC4289 动态切换对比：旧版 UXP 0.8.9 vs MingStarSoft Pro](docs/arch-pro/4289-uxp-vs-pro.gif)](docs/arch-pro/4289.png)
-
-#### 竖构图 · 银核附近的星点
+### 2. 银核与不同天区的局部对比
 
 [![DSC4283 竖构图银核实测：旧版 UXP 0.8.9 与 MingStarSoft Pro 最新引擎对比](docs/arch-pro/4283.png)](docs/arch-pro/4283.png)
 
@@ -106,9 +108,7 @@
 1. [下载 Windows 版](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-Windows-x64.zip)，完整解压到新文件夹，双击 `启动MingStarSoftDesktop.cmd`。
 2. 如需从 Photoshop 启动，先打开目标版本的 Photoshop，关闭桌面版，运行 `一键安装到Photoshop菜单.cmd`。重启 Photoshop 后选择「滤镜 → MingStarSoft」。
 
-[![MingStarSoft Windows 3D 液滴启动动画预览](docs/windows-startup-liquid.gif)](docs/windows-startup-liquid.mp4)
-
-点击画布或按 `Esc` 可跳过启动动画。[查看高清动画](docs/windows-startup-liquid.mp4)
+点击画布或按 `Esc` 可跳过启动动画。
 
 <a id="macos"></a>
 
