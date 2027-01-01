@@ -10,22 +10,23 @@ const installerDir = path.join(root, 'installer');
 const manifest = JSON.parse(fs.readFileSync(path.join(pluginDir, 'manifest.json'), 'utf8'));
 const version = manifest.version;
 
-// 1. Build standalone StarSoft.psjs from plugin/engine.js + plugin/main.js
+// 1. Build standalone MingStarSoft.psjs from plugin/engine.js + plugin/main.js
 const engineRaw = fs.readFileSync(path.join(pluginDir, 'engine.js'), 'utf8');
 const mainRaw = fs.readFileSync(path.join(pluginDir, 'main.js'), 'utf8');
 
 const engineBody = engineRaw.replace(/\r?\nmodule\.exports\s*=\s*StarSoft;\s*$/, '');
-const mainStart = mainRaw.indexOf('// StarSoft |');
+const mainStart = mainRaw.indexOf('// MingStarSoft |');
 const mainEnd = mainRaw.indexOf('require("uxp").entrypoints.setup(');
 if (mainStart < 0 || mainEnd < 0) {
-  throw new Error('Could not locate main.js boundaries for StarSoft.psjs generation');
+  throw new Error('Could not locate main.js boundaries for MingStarSoft.psjs generation');
 }
 const hostBody = mainRaw.slice(mainStart, mainEnd).trimEnd();
 const standaloneEntry = 'try{await starMain(require("uxp").script.executionContext)}catch(err){await reportStarError(err)}\n';
 const standalone = engineBody + '\n' + hostBody + '\n\n' + standaloneEntry;
 if(!hostBody.includes("const VERSION='"+version+"'"))throw Error('Manifest and host version differ');
 new (Object.getPrototypeOf(async function(){}).constructor)(standalone);
-fs.writeFileSync(path.join(root, 'StarSoft.psjs'), standalone, 'utf8');
+fs.writeFileSync(path.join(root, 'MingStarSoft.psjs'), standalone, 'utf8');
+if (process.argv.includes('--standalone-only')) return;
 
 // 2. Pure-Node ZIP builder (UTF-8 filenames + deflate level 9)
 const crcTable = new Uint32Array(256);
@@ -101,7 +102,7 @@ function makeZip(entries) {
   return Buffer.concat([...localParts, cd, eocd]);
 }
 
-// 3. Build StarSoft-<version>.ccx (include LICENSE per MITNC-1.0 Section 1 flow-down)
+// 3. Build MingStarSoft-<version>.ccx (include LICENSE per MITNC-1.0 Section 1 flow-down)
 const licenseBuf = fs.readFileSync(path.join(root, 'LICENSE'));
 const basePluginFiles = ['manifest.json', 'index.html', 'main.js', 'engine.js'];
 const iconDir = path.join(pluginDir, 'icons');
@@ -116,11 +117,11 @@ const ccxEntries = [
   })),
   { name: 'LICENSE', data: licenseBuf }
 ];
-const ccxName = `StarSoft-${version}.ccx`;
+const ccxName = `MingStarSoft-${version}.ccx`;
 const ccxBuf = makeZip(ccxEntries);
 fs.writeFileSync(path.join(root, ccxName), ccxBuf);
 
-// 4. Build distributable Windows release bundle StarSoft-<version>-Windows.zip
+// 4. Build distributable Windows release bundle MingStarSoft-<version>-Windows.zip
 function readUtf8WithBom(filePath) {
   const txt = fs.readFileSync(filePath, 'utf8').replace(/^\uFEFF/, '').replace(/\r?\n/g, '\r\n');
   return Buffer.from('\uFEFF' + txt, 'utf8');
@@ -130,14 +131,14 @@ function readBatCrlf(filePath) {
   return Buffer.from(txt, 'utf8');
 }
 
-const zipPrefix = `StarSoft-${version}-Windows/`;
+const zipPrefix = `MingStarSoft-${version}-Windows/`;
 const releaseEntries = [
   { name: zipPrefix + 'LICENSE', data: licenseBuf },
   { name: zipPrefix + '一键安装到Photoshop.bat', data: readBatCrlf(path.join(installerDir, '一键安装到Photoshop.bat')) },
   { name: zipPrefix + '一键卸载.bat', data: readBatCrlf(path.join(installerDir, '一键卸载.bat')) },
   { name: zipPrefix + '安装教程.md', data: fs.readFileSync(path.join(installerDir, '安装教程.md')) },
   { name: zipPrefix + ccxName, data: ccxBuf },
-  { name: zipPrefix + 'StarSoft.psjs', data: Buffer.from(standalone, 'utf8') },
+  { name: zipPrefix + 'MingStarSoft.psjs', data: Buffer.from(standalone, 'utf8') },
   { name: zipPrefix + 'installer/common.ps1', data: readUtf8WithBom(path.join(installerDir, 'common.ps1')) },
   { name: zipPrefix + 'installer/install.ps1', data: readUtf8WithBom(path.join(installerDir, 'install.ps1')) },
   { name: zipPrefix + 'installer/uninstall.ps1', data: readUtf8WithBom(path.join(installerDir, 'uninstall.ps1')) },
@@ -147,25 +148,25 @@ const releaseEntries = [
   })),
   { name: zipPrefix + 'plugin/LICENSE', data: licenseBuf }
 ];
-const zipName = `StarSoft-${version}-Windows.zip`;
+const zipName = `MingStarSoft-${version}-Windows.zip`;
 const zipBuf = makeZip(releaseEntries);
 fs.writeFileSync(path.join(root, zipName), zipBuf);
 
-// 5. Build distributable macOS release bundle StarSoft-<version>-macOS.zip (drag-and-drop folder install, no script needed)
-const macPrefix = `StarSoft-${version}-macOS/`;
+// 5. Build distributable macOS release bundle MingStarSoft-<version>-macOS.zip (drag-and-drop folder install, no script needed)
+const macPrefix = `MingStarSoft-${version}-macOS/`;
 const macEntries = [
   { name: macPrefix + 'LICENSE', data: licenseBuf },
   { name: macPrefix + '安装与使用说明-macOS.md', data: fs.readFileSync(path.join(installerDir, '安装与使用说明-macOS.md')) },
   { name: macPrefix + ccxName, data: ccxBuf },
-  { name: macPrefix + 'StarSoft.psjs', data: Buffer.from(standalone, 'utf8') },
+  { name: macPrefix + 'MingStarSoft.psjs', data: Buffer.from(standalone, 'utf8') },
   ...pluginFiles.map(name => ({
     name: macPrefix + manifest.id + '/' + name,
     data: fs.readFileSync(path.join(pluginDir, name))
   })),
   { name: macPrefix + manifest.id + '/LICENSE', data: licenseBuf }
 ];
-const macZipName = `StarSoft-${version}-macOS.zip`;
+const macZipName = `MingStarSoft-${version}-macOS.zip`;
 const macZipBuf = makeZip(macEntries);
 fs.writeFileSync(path.join(root, macZipName), macZipBuf);
 
-console.log(`Built StarSoft.psjs (${standalone.length} B), ${ccxName} (${ccxBuf.length} B), ${zipName} (${zipBuf.length} B), and ${macZipName} (${macZipBuf.length} B)`);
+console.log(`Built MingStarSoft.psjs (${standalone.length} B), ${ccxName} (${ccxBuf.length} B), ${zipName} (${zipBuf.length} B), and ${macZipName} (${macZipBuf.length} B)`);

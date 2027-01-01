@@ -5,10 +5,11 @@ $pkgRoot = Split-Path -Parent $PSScriptRoot
 $pluginSrc = Join-Path $pkgRoot 'plugin'
 $manifest = Get-Content -LiteralPath (Join-Path $pluginSrc 'manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $pluginId = 'com.xming.starsoft.local'
-$pluginName = 'StarSoft 星点柔焦'
-if ($manifest.id -ne $pluginId -or $manifest.name -ne $pluginName) { throw '请使用完整的 StarSoft 安装包。' }
+$pluginName = 'MingStarSoft 星点柔焦'
+$legacyPluginName = 'StarSoft 星点柔焦'
+if ($manifest.id -ne $pluginId -or $manifest.name -ne $pluginName) { throw '请使用完整的 MingStarSoft 安装包。' }
 $version = $manifest.version
-$ccxPath = Join-Path $pkgRoot ("StarSoft-" + $version + ".ccx")
+$ccxPath = Join-Path $pkgRoot ("MingStarSoft-" + $version + ".ccx")
 function Find-PhotoshopInstalls {
   $found = New-Object System.Collections.Generic.List[string]
   $addIfValid = {
@@ -70,7 +71,7 @@ function Find-UPIA {
 function Test-StarSoftRegistration {
   $entries = & $upia /list all
   if ($LASTEXITCODE -ne 0) { throw '无法核对 Adobe 插件列表。' }
-  return [bool]($entries | Where-Object { $_ -match '(^|\s)StarSoft(\s|$)|com\.xming\.starsoft\.local' })
+  return [bool]($entries | Where-Object { $_ -match '(^|\s)(Ming)?StarSoft(\s|$)|com\.xming\.starsoft\.local' })
 }
 function Save-StarSoftLocal($psDir) {
   $root = (Resolve-Path -LiteralPath $psDir).Path
@@ -84,7 +85,7 @@ function Save-StarSoftLocal($psDir) {
       (Get-Content -LiteralPath (Join-Path $target 'manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json).id -ne $pluginId) {
     throw "目录身份不匹配 $target"
   }
-  $backup = Join-Path $root ('StarSoft-backup-' + [guid]::NewGuid())
+  $backup = Join-Path $root ('MingStarSoft-backup-' + [guid]::NewGuid())
   Move-Item -LiteralPath $target -Destination $backup
   Write-Host "已将本地插件备份到 $backup"
   return $backup

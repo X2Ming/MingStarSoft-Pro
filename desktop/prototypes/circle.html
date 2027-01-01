@@ -1,0 +1,41 @@
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
+<!-- Copyright (c) 2026 X2Ming -->
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarSoft · 局部柔焦交互验证</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e1116;color:#eceff3;font:14px/1.6 system-ui,"Microsoft YaHei",sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100dvh}
+header,footer,aside{padding:16px 22px}header,footer{display:flex;align-items:center;gap:16px;border-bottom:1px solid #303641}
+header b{font-size:18px;letter-spacing:.3px}small,footer,p{color:#aeb8c7;font-size:13px}footer{border-top:1px solid #303641;border-bottom:none;padding-block:10px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 278px;min-height:0}section{position:relative;background:#080a0e}
+canvas{display:block;position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}aside{background:#161a22;overflow:auto}
+h1{font-size:17px;margin:10px 0}small{margin-right:auto}label{display:block;margin-top:22px}output,strong{color:#f2ca83;font-variant-numeric:tabular-nums}output{float:right}
+input{width:100%;margin:12px 0;accent-color:#f2ca83}button{border:1px solid #3b4553;background:#20252f;color:inherit;border-radius:7px;padding:7px 14px;cursor:pointer;font:inherit}
+button:hover{border-color:#f2ca83}button[aria-pressed=true]{background:#403729;border-color:#a18a5a;color:#ffe1a6}
+nav{display:flex;gap:8px;margin:15px 0}nav button{flex:1}hr{border:0;border-top:1px solid #323947;margin:24px 0}#stats{margin-left:auto}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr) 176px}header,aside,footer{padding:10px}header small{display:none}header{justify-content:space-between}nav button{padding:5px}footer{font-size:11px}}
+</style>
+<header><b>StarSoft</b><small>交互原型　/　模拟星场 · 柔焦镜 4 号</small><strong id="status" aria-live="polite">柔焦后</strong></header>
+<main>
+<section><canvas aria-label="拖动圆心移动控制点，拖动圆周调整半径，拖动画面查看柔焦前"></canvas></section>
+<aside>
+<h1>局部柔焦</h1>
+<nav><button id="wide" aria-pressed="true">横构图</button><button id="tall" aria-pressed="false">竖构图</button></nav>
+<label for="radius">控制半径 <output id="pixels"></output></label>
+<input type="range" min="1" max="100" step="0.1" id="radius">
+<label for="feather">羽化 <output id="percent"></output></label>
+<input type="range" id="feather" min="0" max="100">
+<p>实线是选星范围，虚线以内保留完整强度。边缘的星晕可以延伸到圈外。</p>
+<hr>
+<p>拖圆心移动，拉圆周改大小。<br>按住空白处对比，拖动可平移。<br>滚轮缩放，Esc 取消当前拖动。</p>
+<nav><button id="fit">适合</button><button id="reset">重置</button></nav>
+</aside>
+</main>
+<footer><span id="size"></span><span id="stats"></span></footer>
+<script src="circle.js"></script>
+<script>var module={exports:{}};</script>
+<script src="../../plugin/engine.js"></script>
+<script src="demo.js"></script>
+</html>

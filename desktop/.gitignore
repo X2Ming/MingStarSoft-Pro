@@ -1,0 +1,4 @@
+# Rebuilt by build-desktop.ps1 / build-macos.sh
+/dist/
+/dist-macos/
+/macos/accel/*.node

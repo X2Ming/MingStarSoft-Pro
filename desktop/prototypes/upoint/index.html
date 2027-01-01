@@ -1,0 +1,69 @@
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
+<!-- Copyright (c) 2026 X2Ming -->
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StarSoft · 局部柔焦 | DSC4283</title>
+<style>/* STYLES */</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-star" viewBox="0 0 32 32"><path d="M16 1Q17 14 31 16Q17 17 16 31Q14 17 1 16Q14 14 16 1" fill="currentColor" stroke="none"/><path d="M24 2v8m-4-4h8M7 22v6m-3-3h6"/></symbol>
+<symbol id="i-point" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+<symbol id="i-line" viewBox="0 0 24 24"><path d="M2 8l18-4M4 20l18-4M3 14l7-1.5m4-1 7-1.5"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M4 10h11a5 5 0 0 1 0 10H9M9 5l-5 5 5 5"/></symbol>
+<symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15m-9 4v7m4-7v7"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H3V3h12v2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12q10-15 20 0-10 15-20 0Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+</defs></svg>
+<header>
+  <div class="brand"><svg><use href="#i-star"/></svg>StarSoft</div><span class="sep"></span><span>局部柔焦</span>
+  <span class="filename">_DSC4283.TIF</span>
+  <div class="tools">
+    <button id="undo" title="撤销  Ctrl+Z" aria-label="撤销"><svg><use href="#i-undo"/></svg></button>
+    <button id="redo" title="重做  Ctrl+Shift+Z" aria-label="重做"><svg style="transform:scaleX(-1)"><use href="#i-undo"/></svg></button>
+    <span class="sep"></span>
+    <button id="reset" title="恢复初始蒙版与视图"><svg><use href="#i-reset"/></svg>重置</button>
+  </div>
+</header>
+<main>
+ <div id="work">
+  <div id="stage">
+   <canvas id="scene" aria-label="星野预览，拖中心移动，拖手柄拉伸，拖轮廓等比缩放"></canvas>
+   <div id="fly"></div>
+   <div id="hint">正在载入 4283…</div>
+   <span id="readout" hidden></span>
+  </div>
+  <footer>
+   <button id="fit" title="适合窗口"><svg><use href="#i-fit"/></svg>适合</button>
+   <button id="minus" aria-label="缩小">−</button><span id="zoom"></span><button id="plus" aria-label="放大">+</button>
+   <span class="sep"></span>
+   <span id="help">滚轮缩放 · 拖动画面平移 · 按住空格对比</span>
+   <button id="overlay" aria-pressed="true" title="显示或隐藏画布上的蒙版控件  H"><svg><use href="#i-eye"/></svg>控件</button>
+  </footer>
+ </div>
+ <aside>
+  <section>
+   <h2>柔焦镜 <small id="count"></small></h2>
+   <div id="grades"><button>1 号</button><button>2 号</button><button>3 号</button><button>4 号</button></div>
+  </section>
+  <section>
+   <h2>局部调整 <small id="number"></small></h2>
+   <div class="create"><button id="point"><svg><use href="#i-point"/></svg>控制点 <span>+</span></button><button id="line"><svg><use href="#i-line"/></svg>控制线 <span>+</span></button></div>
+   <div id="list"></div>
+   <div class="rowtools">
+    <button id="float" aria-pressed="true" title="展开或收起点旁滑块"><svg><use href="#i-sliders"/></svg>画布滑块</button>
+    <button id="duplicate" title="复制选中蒙版" aria-label="复制选中蒙版"><svg><use href="#i-copy"/></svg></button>
+    <button id="remove" title="删除选中蒙版  Delete" aria-label="删除选中蒙版"><svg><use href="#i-trash"/></svg></button>
+   </div>
+  </section>
+  <section id="params"><div id="paramHead"></div><div id="sliders"></div></section>
+  <article id="guide"></article>
+ </aside>
+</main>
+<img hidden id="photo" alt="" src="data:image/jpeg;base64,PHOTO_DATA">
+<script>/* SCRIPT */</script>
+</html>

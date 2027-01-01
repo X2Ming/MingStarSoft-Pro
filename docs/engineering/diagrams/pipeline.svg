@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="974" viewBox="0 0 1184 974" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">MingStarSoft (MSF) Photo R1.1 · 一张星空照片如何生成结果</title>
+  <desc id="desc">双图进入星空流程。分步精调按当前步骤计算，切换步骤会改变预览和输出所含的效果。</desc>
+  <defs>
+  <marker id="h65e0ce" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="10.5" refY="6"><path d="M1 1 L11 6 L1 11 Z" fill="#65e0ce"/></marker>
+  <marker id="h88baff" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="10.5" refY="6"><path d="M1 1 L11 6 L1 11 Z" fill="#88baff"/></marker>
+  <marker id="hffc67a" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="10.5" refY="6"><path d="M1 1 L11 6 L1 11 Z" fill="#ffc67a"/></marker>
+  <marker id="hc7abff" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="10.5" refY="6"><path d="M1 1 L11 6 L1 11 Z" fill="#c7abff"/></marker>
+  <marker id="h94acc5" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="10.5" refY="6"><path d="M1 1 L11 6 L1 11 Z" fill="#94acc5"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1184" height="974" rx="0" fill="#0b111d" stroke="none" stroke-width="1.4"/>
+  <path d="M53 25 Q55 41 70 43 Q55 45 53 61 Q51 45 36 43 Q51 41 53 25" fill="#65e0ce"/>
+  <circle cx="68" cy="29" r="2.5" fill="#65e0ce"/>
+  <text x="84" y="51" fill="#f4f8ff" font-size="25" font-weight="700" text-anchor="start">MingStarSoft</text>
+  <text x="199" y="50" fill="#94acc5" font-size="18" font-weight="500" text-anchor="start">Desktop    /    Photo R1.1</text>
+  <text x="1145" y="50" fill="#94acc5" font-size="16" font-weight="600" text-anchor="end">ARCHITECTURE      02    /    03</text>
+  <text x="38" y="103" fill="#f4f8ff" font-size="34" font-weight="700" text-anchor="start">一张星空照片如何生成结果</text>
+  <text x="39" y="139" fill="#bdcde1" font-size="20" font-weight="400" text-anchor="start">双图进入星空流程。分步精调按当前步骤计算，切换步骤会改变预览和输出所含的效果。</text>
+  <path d="M40 163 H1144" fill="none" stroke="#344960" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="40" y="190" width="300" height="134" rx="16" fill="#121e30" stroke="#344960" stroke-width="1.4"/>
+  <rect x="59" y="212" width="5" height="21" rx="2.5" fill="#88baff" stroke="none" stroke-width="1.4"/>
+  <text x="76" y="231" fill="#f4f8ff" font-size="23" font-weight="650" text-anchor="start">双图输入</text>
+  <text x="60" y="266" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">有星原图或星点层</text>
+  <text x="60" y="295" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">同尺寸的无星背景</text>
+  <rect x="411" y="190" width="380" height="134" rx="16" fill="#121e30" stroke="#344960" stroke-width="1.4"/>
+  <rect x="430" y="212" width="5" height="21" rx="2.5" fill="#88baff" stroke="none" stroke-width="1.4"/>
+  <text x="447" y="231" fill="#f4f8ff" font-size="23" font-weight="650" text-anchor="start">选择计算方式</text>
+  <text x="431" y="266" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">依据图像尺寸与可用内存</text>
+  <text x="431" y="295" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">常驻内存或分条带计算</text>
+  <rect x="862" y="190" width="282" height="134" rx="16" fill="#121e30" stroke="#344960" stroke-width="1.4"/>
+  <rect x="881" y="212" width="5" height="21" rx="2.5" fill="#88baff" stroke="none" stroke-width="1.4"/>
+  <text x="898" y="231" fill="#f4f8ff" font-size="23" font-weight="650" text-anchor="start">读取原尺寸数据</text>
+  <text x="882" y="266" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">每 256 行一个条带</text>
+  <text x="882" y="295" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">RGB16 和色彩配置</text>
+  <path d="M347 254 H404" fill="none" stroke="#88baff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h88baff)"/>
+  <path d="M798 254 H855" fill="none" stroke="#88baff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h88baff)"/>
+  <path d="M1003 331 V382" fill="none" stroke="#88baff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h88baff)"/>
+  <rect x="40" y="389" width="1104" height="123" rx="16" fill="#172238" stroke="#425b7b" stroke-width="1.4"/>
+  <text x="63" y="428" fill="#f4f8ff" font-size="24" font-weight="650" text-anchor="start">背景与参考星表</text>
+  <text x="63" y="463" fill="#bdcde1" font-size="19" font-weight="400" text-anchor="start">普通排名按原始星表取前 N 颗。细星轻柔按需补扫微小候选。</text>
+  <text x="63" y="492" fill="#94acc5" font-size="18" font-weight="400" text-anchor="start">有星原图与背景配对时，正差作为星点信号，负残差单独处理。</text>
+  <rect x="886" y="433" width="227" height="34" rx="17" fill="#0b111d" stroke="#88baff" stroke-width="1.1"/>
+  <text x="999.5" y="456" fill="#88baff" font-size="16" font-weight="600" text-anchor="middle">可复用的检测结果</text>
+  <path d="M199 519 v51" fill="none" stroke="#65e0ce" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h65e0ce)"/>
+  <path d="M592 519 v51" fill="none" stroke="#65e0ce" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h65e0ce)"/>
+  <path d="M985 519 v51" fill="none" stroke="#65e0ce" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h65e0ce)"/>
+  <rect x="40" y="578" width="318" height="154" rx="16" fill="#121e30" stroke="#344960" stroke-width="1.4"/>
+  <rect x="59" y="600" width="5" height="21" rx="2.5" fill="#65e0ce" stroke="none" stroke-width="1.4"/>
+  <text x="76" y="619" fill="#f4f8ff" font-size="23" font-weight="650" text-anchor="start">①  分区缩星</text>
+  <text x="60" y="654" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">银河内外曲线与强度</text>
+  <text x="60" y="683" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">保护权重、局部范围</text>
+  <text x="60" y="712" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">结果可作为第二步输入</text>
+  <rect x="433" y="578" width="318" height="154" rx="16" fill="#121e30" stroke="#344960" stroke-width="1.4"/>
+  <rect x="452" y="600" width="5" height="21" rx="2.5" fill="#65e0ce" stroke="none" stroke-width="1.4"/>
+  <text x="469" y="619" fill="#f4f8ff" font-size="23" font-weight="650" text-anchor="start">②  亮星强化</text>
+  <text x="453" y="654" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">按排名或兼容规则选星</text>
+  <text x="453" y="683" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">分层强化和蒙版</text>
+  <text x="453" y="712" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">可给第三步提供跟随权重</text>
+  <rect x="826" y="578" width="318" height="154" rx="16" fill="#121e30" stroke="#344960" stroke-width="1.4"/>
+  <rect x="845" y="600" width="5" height="21" rx="2.5" fill="#65e0ce" stroke="none" stroke-width="1.4"/>
+  <text x="862" y="619" fill="#f4f8ff" font-size="23" font-weight="650" text-anchor="start">③  光学柔焦</text>
+  <text x="846" y="654" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">柔焦镜 1–4 号</text>
+  <text x="846" y="683" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">可叠加细星轻柔</text>
+  <text x="846" y="712" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">按层合成光晕</text>
+  <path d="M365 652 H426" fill="none" stroke="#65e0ce" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h65e0ce)"/>
+  <path d="M758 652 H819" fill="none" stroke="#65e0ce" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h65e0ce)"/>
+  <path d="M199 739 V765 H985 V739" fill="none" stroke="#94acc5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M592 739 V765" fill="none" stroke="#94acc5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="199" cy="765" r="4" fill="#94acc5"/>
+  <circle cx="592" cy="765" r="4" fill="#94acc5"/>
+  <circle cx="985" cy="765" r="4" fill="#94acc5"/>
+  <rect x="40" y="797" width="1104" height="90" rx="14" fill="#112a31" stroke="#42867e" stroke-width="1.4"/>
+  <path d="M592 765 V790" fill="none" stroke="#65e0ce" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#h65e0ce)"/>
+  <text x="63" y="834" fill="#f4f8ff" font-size="22" font-weight="650" text-anchor="start">当前步骤的配方</text>
+  <text x="63" y="864" fill="#bdcde1" font-size="17" font-weight="400" text-anchor="start">实际计算到此步</text>
+  <path d="M292 816 V868" fill="none" stroke="#344960" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="325" y="834" fill="#65e0ce" font-size="21" font-weight="650" text-anchor="start">显示</text>
+  <text x="325" y="864" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">RGB 预览，可按视口核查细节</text>
+  <path d="M696 816 V868" fill="none" stroke="#344960" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="726" y="834" fill="#ffc67a" font-size="21" font-weight="650" text-anchor="start">导出</text>
+  <text x="726" y="864" fill="#bdcde1" font-size="18" font-weight="400" text-anchor="start">按原尺寸生成 TIFF 或 Photoshop 图层</text>
+  <path d="M40 919 H1144" fill="none" stroke="#344960" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="40" y="953" fill="#94acc5" font-size="16" font-weight="400" text-anchor="start">© 2026 X_ming     ·     github.com/X2Ming</text>
+  <text x="1144" y="953" fill="#94acc5" font-size="16" font-weight="500" text-anchor="end">U4 Photo   /   dd2c102</text>
+</svg>
