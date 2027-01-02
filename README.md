@@ -1,6 +1,6 @@
 # <img src="desktop/assets/MingStarSoft_Icon_128.png" width="54" align="absmiddle" alt=""> MingStarSoft Pro (MSF)
 
-[![Desktop](https://img.shields.io/badge/Desktop-0.9.1%20Beta%202-1473e6)](https://github.com/X2Ming/MingStarSoft-Pro/releases/tag/v0.9.1-beta.2)
+[![Desktop](https://img.shields.io/badge/Desktop-0.9.1%20Beta%202-1473e6)](https://github.com/X2Ming/MingStarSoft-Pro/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS-lightgrey.svg)](#快速下载与安装)
 [![Photoshop](https://img.shields.io/badge/Photoshop-25.0%2B%20(2024--2026)-31A8FF.svg)](#uxp)
 [![License: MSF-NC-1.0](https://img.shields.io/badge/License-MSF--NC--1.0%20(Non--Commercial%20%2B%20NO%20CLAUDE)-red.svg)](LICENSE)
@@ -10,7 +10,7 @@
 **为银河、星座与深空照片打造的 16 位无损星点塑型与光学柔焦工具。**
 分区缩星 → 亮星强化 → 物理光学柔焦，三步完成自然通透的星点质感。支持从单张原图直接离线 AI 去星起步，也支持与 Adobe Photoshop 双向无损分层联动。
 
-[**下载 Windows x64 便携版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-Windows-x64.zip)　·　[**下载 macOS Apple 芯片版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-macOS-arm64.zip)　·　[更新说明](https://github.com/X2Ming/MingStarSoft-Pro/releases/tag/v0.9.1-beta.2)
+[**下载 Windows x64 便携版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-Windows-x64/MingStarSoft-Pro-0.9.1-Windows-x64.zip)　·　[**下载 macOS Apple 芯片版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-macOS-arm64/MingStarSoft-Pro-0.9.1-macOS-arm64.zip)　·　[**下载 macOS Intel 版**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-beta.2-macOS-x64/MingStarSoft-Pro-0.9.1-beta.2-macOS-x64.zip)　·　[更新说明](https://github.com/X2Ming/MingStarSoft-Pro/releases)
 
 [安装说明](#install) · [效果对比](#screens) · [三步上手](#adjust) · [柔焦层次指南](#layering) · [Photoshop 插件](#uxp) · [常见问题](#faq) · [问题反馈](#feedback) · [更多资料](#dev)
 
@@ -26,8 +26,9 @@
 
 | 形态 | 适用平台 | 获取方式 | 适合人群 |
 | :--- | :--- | :--- | :--- |
-| **Windows 桌面版** | Windows 10 / 11 x64 | [**下载 ZIP**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-Windows-x64.zip) · [安装说明](#windows) | 从单张原图开始去星、调整星点，或与 Photoshop 分层联动 |
-| **Mac 桌面版** | macOS 13 及以上，Apple 芯片 | [**下载 ZIP**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-macOS-arm64.zip) · [安装说明](#macos) | 在 Mac 上独立处理 TIFF，或从 Photoshop 读取图层继续调整 |
+| **Windows 桌面版** | Windows 10 / 11 x64 | [**下载 ZIP**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-Windows-x64/MingStarSoft-Pro-0.9.1-Windows-x64.zip) · [安装说明](#windows) | 从单张原图开始去星、调整星点，或与 Photoshop 分层联动 |
+| **Mac 桌面版** | macOS 13 及以上，Apple 芯片 | [**下载 ZIP**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-macOS-arm64/MingStarSoft-Pro-0.9.1-macOS-arm64.zip) · [安装说明](#macos) | 在 Mac 上独立处理 TIFF，或从 Photoshop 读取图层继续调整 |
+| **Mac Intel 版** | macOS 13.5 及以上，Intel 芯片 | [**下载 Beta 2 ZIP**](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-beta.2-macOS-x64/MingStarSoft-Pro-0.9.1-beta.2-macOS-x64.zip) · [安装说明](#macos) | 内置 x86_64 运行时，Lab 模型需另装 |
 | **Photoshop 插件 0.8.9** | Windows / macOS，PS 25.0+ | [**下载与安装**](#uxp) | 已有星点层和去星背景，习惯在 Photoshop 中完成后期 |
 
 ### 从手上的素材开始
@@ -109,7 +110,7 @@
 
 ### Windows
 
-1. [下载 Windows 版](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-Windows-x64.zip)，完整解压到新文件夹，双击 `启动MingStarSoftDesktop.cmd`。
+1. [下载 Windows 版](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-Windows-x64/MingStarSoft-Pro-0.9.1-Windows-x64.zip)，完整解压到新文件夹，双击 `启动MingStarSoftDesktop.cmd`。
 2. 如需从 Photoshop 启动，先打开目标版本的 Photoshop，关闭桌面版，运行 `一键安装到Photoshop菜单.cmd`。重启 Photoshop 后选择「滤镜 → MingStarSoft」。
 
 点击画布或按 `Esc` 可跳过启动动画。
@@ -118,7 +119,7 @@
 
 ### macOS
 
-1. [下载 Apple 芯片版](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/v0.9.1-beta.2/MingStarSoft-Pro-0.9.1-beta.2-macOS-arm64.zip)，解压后将 `MingStarSoftDesktop.app` 拖到「应用程序」。
+1. [下载 Apple 芯片版](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-macOS-arm64/MingStarSoft-Pro-0.9.1-macOS-arm64.zip) 或 [下载 Intel 版（macOS 13.5 起）](https://github.com/X2Ming/MingStarSoft-Pro/releases/download/Pro-0.9.1-beta.2-macOS-x64/MingStarSoft-Pro-0.9.1-beta.2-macOS-x64.zip)，解压后将 `MingStarSoftDesktop.app` 拖到「应用程序」。
 2. 从「应用程序」打开。首次与 Photoshop 联动时，按系统提示允许自动化控制。
 
 <a id="lab"></a>
